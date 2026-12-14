@@ -1,8 +1,8 @@
 <img src="./banner.svg" alt="Ben Le Cam, Lead Product Manager who ships with AI" width="100%">
 
-### Hi, I'm Ben
+### Hi, I'm Ben Le Cam
 
-Lead Product Manager, 8+ years across SaaS, AI, robotics and marketplaces. I prototype with AI, put it in front of customers, and hand engineering a spec that has already been tested by the people who will use it.
+Lead Product Manager in Philadelphia, 8+ years across SaaS, AI, robotics and marketplaces. Open to Lead PM roles, remote or in Philly. I prototype with AI, put it in front of customers, and hand engineering a spec that has already been tested by the people who will use it.
 
 This page is the hands on side of my work: things I've built, wired to real APIs, running in production.
 
@@ -37,4 +37,4 @@ Claude Code · Anthropic API · Cloudflare Pages · Cal.com API · GitHub · Can
 
 ### Let's talk
 
-[benjaminlecam.info](https://benjaminlecam.info) · [LinkedIn](https://www.linkedin.com/in/benjaminlecam/) · [Book a 30 min intro](https://cal.com/benjamin-le-cam/30min)
+[benjaminlecam.info](https://benjaminlecam.info) · [Résumé](https://benjaminlecam.info/resume/) · [LinkedIn](https://www.linkedin.com/in/benjaminlecam/) · [Book a 30 min intro](https://cal.com/benjamin-le-cam/30min)
